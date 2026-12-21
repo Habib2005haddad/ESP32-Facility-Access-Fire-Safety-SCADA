@@ -1,0 +1,10 @@
+## Prototype & Dashboard Preview
+
+### Physical Model & Hardware Setup
+
+| Facility Overview | Security Gate & Signaling | Top-Down Circuit Wiring |
+| :---: | :---: | :---: |
+| ![Facility Overview](images/facility-overview.jpg) | ![Gate Detail](images/gate-detail.jpg) | ![Circuit Wiring](images/circuit-topdown.jpg) |
+
+### Web / IoT Monitoring Interface
+![Web Dashboard Screenshot](images/web-dashboard.png)
